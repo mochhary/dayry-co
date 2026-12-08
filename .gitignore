@@ -1,0 +1,19 @@
+# Rahasia: jangan pernah di-commit. Contoh variabel ada di env.example.
+.env*
+.dev.vars
+
+# Dependensi dan hasil build
+node_modules/
+dist/
+out/
+.wrangler/
+
+# Media besar (MP4 disimpan di R2, bukan di git)
+*.mp4
+*.wav
+
+# Pengaturan lokal Claude Code
+.claude/settings.local.json
+
+# Sampah sistem
+.DS_Store
